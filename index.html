@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TCS News</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+.container{
+    width:90%;
+    margin:60px auto;
+}
+
+.cards{
+    display:flex;
+    gap:40px;
+    justify-content:center;
+}
+
+.card{
+    background:#fff;
+    width:100%;
+    max-width:370px;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.blog-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.blog{
+    font-size:14px;
+    color:#777;
+}
+
+.arrow{
+    font-size:18px;
+    color:#ff4d4d;
+    cursor:pointer;
+}
+
+.card-content h2{
+    font-size:22px;
+    font-weight:500;
+    color:#111;
+    margin-bottom:12px;
+    line-height:1.4;
+}
+
+.card-content p{
+    font-size:15px;
+    color:#666;
+    line-height:1.6;
+}
+
+@media(max-width:1100px){
+    .cards{
+        flex-wrap:wrap;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="cards">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="image1.jpg" alt="">
+            <div class="card-content">
+                <div class="blog-row">
+                    <span class="blog">Blog</span>
+                    <span class="arrow">➜</span>
+                </div>
+                <h2>Balancing the risks and opportunities of AI-driven procurement</h2>
+                <p>The many benefits AI can bring to procurement organizations are well...</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="image2.jpg" alt="">
+            <div class="card-content">
+                <div class="blog-row">
+                    <span class="blog">Blog</span>
+                    <span class="arrow">➜</span>
+                </div>
+                <h2>2026 Supply Chain Outlook: 4 Macro Trends Procurement Leaders Must...</h2>
+                <p>As 2026 approaches, the global economy is settling into a new pattern. Not a crisis. No...</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="image3.jpg" alt="">
+            <div class="card-content">
+                <div class="blog-row">
+                    <span class="blog">Blog</span>
+                    <span class="arrow">➜</span>
+                </div>
+                <h2>Ten trends set to transform procurement in 2026</h2>
+                <p>2025 was another year of widespread change and transformation for procurement...</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
